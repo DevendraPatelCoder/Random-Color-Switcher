@@ -20,6 +20,7 @@ A simple, interactive web application built with HTML, CSS, and vanilla JavaScri
 1. Clone or download this repository to your computer.
 2. Open the project folder.
 3. Double-click `index.html` to open it in your browser.
+4. Project Link: "https://randomcolorswitcher.netlify.app/"
 
 ## 📂 Project Structure
 
